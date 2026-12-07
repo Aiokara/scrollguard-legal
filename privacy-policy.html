@@ -21,10 +21,22 @@ nav { display:flex; gap:24px; } section { scroll-margin-top:16px; }
 <p><strong>アプリ名 / App:</strong> SwipeMiles（旧 ScrollGuard / formerly ScrollGuard）</p>
 <p><strong>提供者 / Provider:</strong> Satoshi Okubo</p>
 <p><strong>お問い合わせ / Contact:</strong> <a href="mailto:swipemiles.support@icloud.com">swipemiles.support@icloud.com</a></p>
-<p><strong>改定日・施行日 / Revised and effective:</strong> 2026-12-07</p>
+<p><strong>改定日 / Revised:</strong> 2026-12-07</p>
+<p><strong>施行日 / Effective:</strong> 2026-12-14</p>
 <section id="ja" lang="ja" aria-labelledby="language-ja">
 <h2 id="language-ja">日本語</h2>
 <p>SwipeMiles（以下「本アプリ」）が扱う情報、その目的、保存・削除、利用者の選択を説明します。オンラインでの共有への参加は任意です。提供状況はアプリで案内し、未提供の機能のために情報を送信しません。提供者の住所は、請求があれば遅滞なくお知らせします。</p>
+<h3>利用目的のまとめ</h3>
+<p>本アプリは、取り扱う情報を次の目的に使います。詳しくは各項のとおりです。</p>
+<ul>
+<li>計測・ブロック・レリック・振り返りなど、本アプリの機能を端末で提供するため（第1項）</li>
+<li>友達・世界集計・名前付きランキング・本人専用バックアップなど、許可を得たオンライン機能を提供するため（第2項）</li>
+<li>Apple連携とアカウントの管理、購入とProの確認、紹介の特典の付与、通知のため（第2項・紹介特典・第3項）</li>
+<li>通報・遮断への対応、不正利用の防止、安全の確保のため（第4項）</li>
+<li>利用状況と性能の分析による改善、広告の効果の確認のため（第5項。解析がONの時）</li>
+<li>お問い合わせや開示等の請求への対応、規約・法令に基づく対応のため（第6項・第8項）</li>
+</ul>
+<p>これらの目的を超えて個人情報を使う時は、法令で認められる場合を除き、前もって本人の同意を得ます。</p>
 <h3>1. 端末内で処理する情報</h3>
 <ul>
 <li><strong>センサーと歩行：</strong> 加速度等の生センサーデータ、歩数・歩行距離をCore Motion等で処理し、スクロールの推定、ブロック解除、歩いた距離で見つかるレリックに使います。生データや歩行の詳細はSwipeMilesサーバーへ送りません。</li>
@@ -71,7 +83,7 @@ nav { display:flex; gap:24px; } section { scroll-margin-top:16px; }
 <li>レリックを何番目まで開けたか（1〜6番目。歩いた距離か減らしたスクロールのおおまかな節目に当たります）、初めて距離が出るまでの時間の区分</li>
 <li>インストールからの日数とインストールした週、端末の設定の地域とアプリの表示の言語、招待・紹介のコードで始めたか（コードそのものは送りません）</li>
 <li>この版から初めて使い始めた人だけ、App Storeの広告（Apple Ads）から入れたかと、その広告のキャンペーン・広告グループ・キーワードの番号（年齢の答えが済み、解析がONの時に1回だけ。広告の文・検索した言葉・日時・国は送りません）</li>
-<li>起動・前面への切り替えとそれにかかった時間、画面の表示や通信にかかった時間と結果の区分、動作の引っかかり・メモリの使用量など性能の数値（OSのMetricKitの毎日の集計）、障害の発生、アプリ・OSの版、端末モデル、言語・タイムゾーン、セッション等の技術情報</li>
+<li>起動・前面への切り替えとそれにかかった時間、画面の表示や通信にかかった時間と結果の区分、動作の引っかかり・メモリの使用量など性能の数値（OSのMetricKitの毎日の集計）、読み込みの画面が出ていた時間とその内訳、画面の書き換えのコマの遅れ（カクつき）の数値、その時の端末の温度の状態・省電力モード・アプリのメモリの使用量、障害の発生、アプリ・OSの版、端末モデル、言語・タイムゾーン、セッション等の技術情報</li>
 </ul>
 <p>SDKの匿名識別子ごとに、上の回答の区分を記録します（PostHogの人物の記録。氏名などで本人を特定するためのものではありません）。サービスのアカウントID・Appleの識別子・購入の利用者IDとは結合しませんが、完全な匿名性を保証するものではありません。下のテスト版の研究記録を除き、使用時間・スクロール距離の数値、選択アプリ・制限トークン（選択数は上の初回の設定の区分だけ）、<strong>Screen Timeの許可状態</strong>、年齢そのもの、名前・写真・紹介コード・招待のリンク、メッセージ本文、位置、クラッシュスタックや生の診断内容は送りません。ただし、スクリーンタイムの許可は初回の設定で必須のため、その先の画面へ進んだことから、許可したことが分かります。使っていないfeature flagsの先読み、画面の自動記録・操作の自動記録・セッションの録画・アンケートは無効にしています。</p>
 <p>他社の広告を目的とするトラッキングやIDFAの収集は行いません。広告から入れたかの確認は、Appleの帰属の仕組み（AdServices）で端末が作るトークン（IDFAではなく、追跡の許可は要りません）をAppleに送り、答えの番号だけを受け取るもので、広告の効果（広告から来た人がどれくらい続け、購入したか）を見るためだけに使います。PostHogはIPを保存せず、IPからのおおよその位置を保持しない設定で運用し、アプリからも位置の推定をしないよう指定して送ります。地域は端末の設定（言語と地域）から取ります。解析はいつでも設定の「改善のための利用解析」でOFFにできます。OFFにするとPostHogの取得・送信・保存済みの送信待ちを止め、ONに戻してもOFFの間の操作はさかのぼって送りません。初回の設定で13歳未満と答えた場合は、その時点で解析をOFFにします。既に送信済みの情報の削除は、設定の「サポート」に出る解析IDを添えて連絡先へ請求できます。オンラインアカウントの削除や計測記録の削除をすると、解析の匿名識別子を作り直します。前の識別子で送った記録は匿名のまま残るため、その削除も望む場合は、削除の操作の前に解析IDを控えて請求してください。</p>
@@ -84,7 +96,8 @@ nav { display:flex; gap:24px; } section { scroll-margin-top:16px; }
 <li><strong>PostHog：</strong> 前項の製品解析。送信時のIPアドレス、端末・SDK等の通信情報を受け取ります。IPと位置は前項の設定で保存対象から外します。</li>
 <li><strong>メールサービス：</strong> 本人が送るお問い合わせの返信先・本文等が提供者に届き、カスタマーサポートと請求対応に使います。</li>
 </ul>
-<p>提供者は保守・安全対策・サポート・削除対応に必要な範囲で取り扱います。委託する第三者にも、本ポリシーと同等の個人情報保護を提供することを求めます。<strong>利用者の情報を販売しません。</strong></p>
+<p>提供者は保守・安全対策・サポート・削除対応に必要な範囲で取り扱います。委託する第三者にも、本ポリシーと同等の個人情報保護を提供することを求めます。委託先は、契約や設定の確認などで必要かつ適切に監督します。<strong>利用者の情報を販売しません。</strong></p>
+<p>提供者は、次の場合を除き、本人の同意なく個人情報を第三者に提供しません：法令に基づく場合、人の生命・身体・財産の保護に必要で本人の同意を得ることが難しい場合、公衆衛生の向上や児童の健全な育成に特に必要で本人の同意を得ることが難しい場合、国の機関などが法令に定める事務を行うことに協力する必要がある場合、上記の処理先に取扱いを委託する場合、事業の承継に伴う場合。友達・ランキングなどでほかの利用者に見える情報は、第2項の許可に基づいて表示します。</p>
 <p>処理先のCloudflare・Apple・RevenueCat・PostHogはいずれも米国の事業者で、米国を含む外国で取り扱われる場合があります（PostHogの送信先は米国です）。国外では個人情報保護制度が日本と異なる場合があるため、委託先の保護措置・契約・アクセス管理を確認し、適切な保護を求めます。処理先が保持するログ等の期間はサービスと設定によって異なります。お問い合わせで確認・削除を受け付けます。</p>
 <h3>7. 保存期間と削除の範囲</h3>
 <ul>
@@ -108,18 +121,37 @@ nav { display:flex; gap:24px; } section { scroll-margin-top:16px; }
 <p><strong>本人用バックアップ削除：</strong> 「非公開バックアップ」の「保存済みバックアップを削除」で、同期を止め、本人用の日次スナップショット、レリック・固定基準・ホームに飾るレリック・設定、昨日のあなたとの対戦の結果、ブロック達成／対象外の日、利用した日の記録、本人用の名前・写真をサーバーから消します。端末の記録は残ります。友達・世界向けにも保存した距離、用途別の名前・写真、友達関係・共有対戦・通報等は一括削除しません。共有にも使う写真のコピーは、その共有の目的で残る場合があります。</p>
 <p><strong>アカウント削除：</strong> 設定の「アカウントと公開範囲」の「オンラインアカウントを削除」で、利用資格を無効にし、本人用および用途別プロフィール、写真、友達関係、日次・対戦・実績・バックアップ、紹介の記録、RevenueCatの利用者IDとProの判定、通報（した・された）、遮断の記録、今のブロックの状態、友達向けの推定の距離等の関連記録を削除します。Appleとの連携の取り消しをAppleへ求め、できなかった場合はiOSの設定で連携をやめる方法を案内します。削除済みと識別して再作成を防ぐ墓標は残します。友達・世界向けに保存した記録まで消したい場合はこちらを使います。匿名の世界の日次集計、相手の端末のキャッシュ、他の処理先が独自に持つ購入・解析記録までは消去しません。</p>
 <h3>8. 開示等の請求と安全管理</h3>
-<p>保有個人情報の利用目的の通知、開示・訂正・追加・削除、利用停止・消去、第三者提供の停止について、上記メールで受け付けます。対象のアカウントや請求内容をお知らせください。利用解析の記録については、設定の「サポート」に出る解析IDを添えてください。パスワードや認証トークンをメールに書かないでください。必要な範囲で本人確認を行い、適用される法令に従って対応し、対応できない場合は理由をお知らせします。アプリを使えなくなった場合もメールで請求できます。</p>
+<p>保有個人情報の利用目的の通知、開示・訂正・追加・削除、利用停止・消去、第三者提供の停止について、上記メールで受け付けます。対象のアカウントや請求内容をお知らせください。利用解析の記録については、設定の「サポート」に出る解析IDを添えてください。パスワードや認証トークンをメールに書かないでください。必要な範囲で本人確認を行い、適用される法令に従って対応し、対応できない場合は理由をお知らせします。アプリを使えなくなった場合もメールで請求できます。本人確認のため、対象のアカウントや端末についてお尋ねする場合があります。代理人による請求は、代理の権限を確認できる書類を添えてください。回答は、原則として請求を受けたメールアドレスへのメールで行います。手数料はいただきません。</p>
 <p>通信の暗号化、端末資格・目的別認可、最小限の閲覧権限、端末保存の保護、削除期限と復旧時の台帳再適用、保守時のアクセス管理等で漏えい・不正利用の防止に努めます。安全管理措置の詳細も、対策に支障のない範囲でメールで回答します。</p>
 <h3>9. 未成年</h3>
 <p>友達・世界集計・名前付きランキングのオンラインの共有は13歳以上が対象です。紹介の計上は上記のとおり別に扱います。初回の設定では13〜60歳の年齢を入力し、13歳未満の場合は初回の設定を先へ進めません。年齢の入力は名前の入力とApple連携（任意）の後のため、13歳未満で止めた場合も、それまでに入力した名前が端末に、それまでの操作で作られた端末資格やApple連携の記録がサーバーに残る場合があります。その削除はメールで請求できます。共有を許可する画面と説明では、13歳以上が対象であることを示します。生年月日は保存しません。入力した年齢は、改善レポートの試算のためだけに端末に残し、サーバーへ送りません。利用解析がONの時は、年齢の区分（13〜15歳など）だけを第5項のとおり送ります。13歳未満と答えた場合は、その時点で利用解析をOFFにし、年齢の区分も送りません（それより前の画面の到達は、年齢の情報を含まずに送られている場合があります。削除はメールで請求できます）。適用される法令で必要な保護者の同意を得てください。年齢や不適切な利用の懸念は連絡先へお知らせください。</p>
 <h3>10. 改定と連絡先</h3>
 <p>機能や収集・共有が増える場合は、開始前にアプリで知らせ、必要な新しい許可を取ります。Webページの改定や過去の許可だけで用途を広げません。</p>
+<p>本ポリシーを改定する時は、改定後の内容と施行日を、その日より前に本ページで公開し、重要な変更はアプリ内でも知らせます。法令で本人の同意が必要な変更は、同意を得てから行います。日本語と英語の内容が食い違う場合は、日本語版が優先します。</p>
+<p>個人情報の取扱いに関する苦情・相談は、下のメールで受け付け、適切かつ速やかに対応します。</p>
 <p>提供者：Satoshi Okubo。住所は、請求があれば遅滞なくお知らせします。</p>
 <p>メール：<a href="mailto:swipemiles.support@icloud.com">swipemiles.support@icloud.com</a></p>
+<h3>11. Cookie等と外部のリンク先</h3>
+<ul>
+<li>本アプリは、Cookie を使った追跡を行いません。設定や第5項の解析の識別子などは、端末の中の保存領域に保存します。</li>
+<li>本ページは GitHub Pages で公開しており、Cookie や解析のスクリプトを使いません。ページを開いた時のIPアドレスなどのアクセスの記録は、GitHub がその方針に従って処理します。</li>
+<li>本アプリや本ページから移動する外部のサイト・サービス（App Store、Apple のサポートページなど）での情報の取扱いには、本ポリシーではなく各事業者の方針が適用されます。</li>
+</ul>
 </section>
 <section id="en" lang="en" aria-labelledby="language-en">
 <h2 id="language-en">English</h2>
 <p>This policy explains the information handled by SwipeMiles (the “App”), its purposes, retention, deletion and your choices. Joining online sharing is optional. Availability is explained in the App; information is not sent for unavailable features. The provider’s address will be disclosed without delay upon request.</p>
+<h3>Summary of purposes</h3>
+<p>The App uses the information it handles for the following purposes. Details are in each section.</p>
+<ul>
+<li>Providing App features on your device, such as measurement, blocking, Relics and reviews (Section 1)</li>
+<li>Providing online features you permit, such as Friends, World aggregate, Named ranking and private backup (Section 2)</li>
+<li>Apple linking and account management, purchases and Pro checks, referral rewards, and notifications (Section 2, Referral rewards, Section 3)</li>
+<li>Handling reports and blocks, preventing misuse and keeping the Service safe (Section 4)</li>
+<li>Improving the App by analyzing usage and performance, and checking ad effectiveness (Section 5, while Analytics is ON)</li>
+<li>Responding to inquiries and requests for access and similar, and complying with the Terms and the law (Sections 6 and 8)</li>
+</ul>
+<p>We obtain your consent in advance before using personal information beyond these purposes, except where the law permits.</p>
 <h3>1. Information processed on your device</h3>
 <ul>
 <li><strong>Sensors and walking:</strong> Core Motion and related OS features process raw motion, steps and walking distance to estimate scrolling, unlock blocks and find Relics by walking distance. Raw sensors and detailed walking records are not sent to SwipeMiles servers.</li>
@@ -166,7 +198,7 @@ nav { display:flex; gap:24px; } section { scroll-margin-top:16px; }
 <li>Which Relic you opened (1st to 6th, roughly corresponding to walking or reduced-scrolling milestones) and a range for how long it took until your first distance appeared</li>
 <li>Days since install and the install week, the region from your device settings and the App’s display language, and whether you started with an invite or referral code (the code itself is not sent)</li>
 <li>Only for people who start using the App from this version: whether you installed it from an App Store ad (Apple Ads) and that ad’s campaign, ad group and keyword numbers (once, only after the age answer and while analytics is ON; ad text, search terms, dates and countries are not sent)</li>
-<li>Launches and foregrounding and how long they took, how long screens and server requests took with an outcome category, performance figures such as stutter, hangs and memory use (iOS MetricKit daily summaries), diagnostic occurrences, app/OS versions, device model, language/time zone, sessions and technical context</li>
+<li>Launches and foregrounding and how long they took, how long screens and server requests took with an outcome category, performance figures such as stutter, hangs and memory use (iOS MetricKit daily summaries), how long the loading screen was shown and its breakdown, figures on late screen frames (stutter), and the device’s thermal state, Low Power Mode and the App’s memory use at that time, diagnostic occurrences, app/OS versions, device model, language/time zone, sessions and technical context</li>
 </ul>
 <p>The answer categories above are recorded per SDK anonymous identifier (a PostHog person record, not used to identify you by name). They are not linked to the service account ID, Apple identifiers or the purchase user ID; this is not a guarantee of complete anonymity. Except for the test-build research records below, usage time and scroll distance amounts, app identities/tokens (selection counts only as the setup categories above), <strong>Screen Time permission state</strong>, the age itself, names/photos/referral codes/invite links, messages, location, crash stacks and raw diagnostics are excluded. Because Screen Time permission is required during first-run setup, reaching the screens after it does show that you allowed it. Unused feature-flag preloading, automatic screen and interaction capture, session recording and surveys are disabled.</p>
 <p>We do not perform tracking for another company’s advertising or collect IDFA. Checking whether you came from an ad sends Apple a token that your device creates through Apple’s attribution framework (AdServices; it is not IDFA and needs no tracking permission) and receives only the numbers in Apple’s answer; it is used only to see how well our ads work (how many people who came from an ad continue and purchase). PostHog is operated with settings that discard IP addresses and do not retain IP-derived approximate location, and the App also asks PostHog not to estimate location; the region comes from your device settings (Language &amp; Region). You can turn analytics OFF at any time with “Optional analytics” in Settings. Turning it OFF stops collection/transmission and the stored pending SDK queue, and turning it back ON does not send what happened while it was OFF. If you answer under 13 during first-run setup, analytics is turned OFF at that point. You can request deletion of previously sent information by email with the analytics ID shown in Settings &gt; “Support”. Deleting the online account or the measurement records creates a new anonymous analytics identifier; records sent under the previous identifier remain anonymous, so if you also want them deleted, note the analytics ID before deleting and include it in your request.</p>
@@ -179,7 +211,8 @@ nav { display:flex; gap:24px; } section { scroll-margin-top:16px; }
 <li><strong>PostHog:</strong> Product analytics described above. It receives source IP and device/SDK connection information; IP and location are excluded from storage through the stated settings.</li>
 <li><strong>Email services:</strong> Your chosen support email provides a reply address, message and related information for customer support and requests.</li>
 </ul>
-<p>The provider accesses information as needed for maintenance, safety, support and deletion. Third-party processors are required to provide personal-information protection equivalent to this policy. <strong>We do not sell your information.</strong></p>
+<p>The provider accesses information as needed for maintenance, safety, support and deletion. Third-party processors are required to provide personal-information protection equivalent to this policy, and we supervise them as necessary and appropriate, for example by checking contracts and settings. <strong>We do not sell your information.</strong></p>
+<p>We do not provide personal information to third parties without your consent, except: where required by law; where necessary to protect a person&#x27;s life, body or property and it is difficult to obtain your consent; where especially necessary for public health or the sound upbringing of children and it is difficult to obtain your consent; where necessary to cooperate with a government body performing duties prescribed by law; when entrusting handling to the processors above; and in connection with a succession of the business. Information visible to other users through Friends, rankings and similar features is shown based on the permissions in Section 2.</p>
 <p>Our processors Cloudflare, Apple, RevenueCat and PostHog are all US companies, and information may be handled outside Japan, including in the United States (the PostHog endpoint is in the United States). Foreign privacy systems may differ. We check processor safeguards, contracts and access management and require appropriate protection. Processor log retention varies by service/settings. Contact us for information and deletion requests.</p>
 <h3>7. Retention and deletion scope</h3>
 <ul>
@@ -203,14 +236,22 @@ nav { display:flex; gap:24px; } section { scroll-margin-top:16px; }
 <p><strong>Delete private backup:</strong> “Delete saved backup” on the “Private backup” screen stops sync and deletes from the server your private daily snapshots, Relics/baseline/the Relic displayed on Home/settings, results against yesterday’s you, block completion/excluded days, visit-day records and the private name/photo. Device records remain. It does not bulk-delete distance also stored for friends/world purposes, scoped names/photos, friendships, shared battles or reports. Photo copies also used for sharing may remain for that purpose.</p>
 <p><strong>Delete account:</strong> “Delete online account” in Settings &gt; “Account and visibility” invalidates access and deletes private/scoped profiles, photos, friendships, daily/battle/achievement/backup records, referral records, RevenueCat app user IDs and Pro check results, reports (made by or about you), block records, current block states, estimated friend distances and related records. The server asks Apple to revoke the Apple link; if that fails, the App explains how to stop using Sign in with Apple in iOS Settings. A deleted-account tombstone remains to prevent recreation. Use this operation to delete stored friend/world records as well. It does not erase anonymous world daily aggregates, friends’ device caches or independent purchase/analytics records held by processors.</p>
 <h3>8. Requests and security measures</h3>
-<p>Email us to request notice of purposes, access, correction/addition/deletion, suspension/erasure or cessation of third-party provision of retained personal information. Identify the account and request; for analytics records, include the analytics ID shown in Settings &gt; “Support”. Do not email passwords or authentication tokens. We verify identity as needed, respond under applicable law and explain reasons if unable to comply. Email remains available if you can no longer use the App.</p>
+<p>Email us to request notice of purposes, access, correction/addition/deletion, suspension/erasure or cessation of third-party provision of retained personal information. Identify the account and request; for analytics records, include the analytics ID shown in Settings &gt; “Support”. Do not email passwords or authentication tokens. We verify identity as needed, respond under applicable law and explain reasons if unable to comply. Email remains available if you can no longer use the App. To verify identity, we may ask about the account or device concerned. A request by an agent must include documents showing the agent&#x27;s authority. We reply, as a rule, by email to the address the request came from. We charge no fee.</p>
 <p>We work to prevent leakage/misuse through encrypted communication, device credentials and purpose authorization, limited access, protected device storage, retention/deletion and recovery-ledger procedures, and maintenance access controls. We provide details of safeguards by email where disclosure does not compromise them.</p>
 <h3>9. Minors</h3>
 <p>Online sharing through Friends, World aggregate and Named ranking is for ages 13 and above; referral counting is separate, as described above. First-run setup asks for an age from 13 to 60 and does not continue if you are under 13. Age entry comes after name entry and optional Apple linking, so if setup stops because you are under 13, the name entered so far may remain on the device, and device credentials or Apple-link records created by earlier steps may remain on the server. You can request their deletion by email. Permission screens and explanations state that sharing is for ages 13 and above. We do not store a date of birth. The age you enter stays on the device only for the improvement report’s estimates and is not sent to the server. While Analytics is ON, only an age range (such as 13–15) is sent as described in Section 5. If you answer under 13, analytics is turned OFF at that point and no age range is sent (screen progress before that, which contains no age information, may already have been sent; you can request its deletion by email). Obtain parental consent where applicable law requires it. Contact us about age-related or inappropriate use.</p>
 <h3>10. Changes and contact</h3>
 <p>Before expanding features, collection or sharing, we explain the change in the App and obtain the necessary new permission. A web-page update or past permission alone does not expand purposes.</p>
+<p>When we update this policy, we publish the updated policy and its effective date on this page before that date, and explain material changes in the App. Changes that require your consent under law are made only after obtaining it. If the Japanese and English versions differ, the Japanese version prevails.</p>
+<p>We accept complaints and questions about the handling of personal information at the email address below and respond appropriately and promptly.</p>
 <p>Provider: Satoshi Okubo. The provider’s address will be disclosed without delay upon request.</p>
 <p>Email: <a href="mailto:swipemiles.support@icloud.com">swipemiles.support@icloud.com</a></p>
+<h3>11. Cookies and external links</h3>
+<ul>
+<li>The App does not use cookies for tracking. Settings, the analytics identifier in Section 5 and similar data are kept in storage on your device.</li>
+<li>This page is published on GitHub Pages and uses no cookies or analytics scripts. Access records such as the IP address used to open the page are processed by GitHub under its own policies.</li>
+<li>External sites and services you reach from the App or this page (such as the App Store and Apple&#x27;s support pages) handle information under their own policies, not this policy.</li>
+</ul>
 </section>
 </main>
 </body>
